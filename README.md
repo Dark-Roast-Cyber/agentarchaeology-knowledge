@@ -29,7 +29,7 @@ field-notes/       Practical investigation guidance
 glossary/          Vocabulary and short explainers
 tool-surfaces/     Notes about places agents can act or leave evidence
 checklists/        Repeatable investigation and preservation checklists
-references/        Longer reference notes and schemas
+references/        Primary sources and longer reference notes
 templates/         Copyable starter files for contributors
 ```
 
@@ -48,4 +48,8 @@ tags: ["evidence", "preservation"]
 ---
 ```
 
-Use `status: "draft"` for work that should be reviewed carefully before publication.
+Use `status: "draft"` for work that should be reviewed carefully before publication. The site shows drafts with a draft badge.
+
+Link to other entries with full `https://agentarchaeology.ai/knowledge/...` URLs so links work both on GitHub and on the site.
+
+Files under `templates/` are not published.

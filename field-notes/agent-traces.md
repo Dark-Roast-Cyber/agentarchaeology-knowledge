@@ -38,3 +38,9 @@ Start with a bounded event: a task, session, timeframe, affected asset, or suspi
 ## Interpretation Traps
 
 Trace records often differ by client, model provider, extension, shell, and storage backend. Do not assume one client captures the same fields as another.
+
+## Next Steps
+
+- [Locate Agent Records Before Collection](https://agentarchaeology.ai/knowledge/checklists/locate-agent-records/)
+- [Session Stores](https://agentarchaeology.ai/knowledge/field-notes/session-stores/)
+- [Tool Calls](https://agentarchaeology.ai/knowledge/field-notes/tool-calls/)
