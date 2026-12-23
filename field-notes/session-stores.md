@@ -24,6 +24,7 @@ Defaults differ by tool, version, and platform. Start from the [tool locations c
 - SQLite in WAL mode keeps recent writes in a `-wal` file beside the database. Copy the database, `-wal`, and `-shm` files together. When the last connection closes, SQLite checkpoints the WAL into the database and removes it ([SQLite WAL](https://www.sqlite.org/wal.html)). Opening the original with a query tool can therefore change it.
 - For JSONL, record size and hash at collection. A truncated final line is normal for a file that was being written.
 - Record the tool version. Store formats change between releases.
+- Collect early. Some harnesses delete old sessions on a timer; Claude Code removes transcripts after 30 days by default ([Claude Code data on disk](https://code.claude.com/docs/en/claude-directory)).
 
 ## What To Inspect
 
